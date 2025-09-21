@@ -1,0 +1,93 @@
+/* Shared container styling */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f4f4f9;
+  padding: 20px;
+}
+
+/* Shared form card styling */
+.auth-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 350px;
+  min-height: 350px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-form h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Inputs */
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.auth-form input:focus {
+  border-color: #007bff;
+}
+
+/* Error messages */
+.error {
+  display: block;
+  margin-bottom: 10px;
+  color: red;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Submit button */
+.auth-form button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-form button:hover {
+  background: #0056b3;
+}
+
+/* Links below form */
+.auth-form p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.auth-form a,
+.auth-form .auth-link {
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-form a:hover,
+.auth-form .auth-link:hover {
+  text-decoration: underline;
+}
